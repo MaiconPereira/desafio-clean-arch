@@ -50,7 +50,3 @@ Use o arquivo `api.http` na raiz do projeto para:
 - Listar orders via REST.
 - Criar uma order via GraphQL.
 - Listar orders via GraphQL.
-
-## Repositório
-
-https://github.com/MaiconPereira/desafio-clean-arch
